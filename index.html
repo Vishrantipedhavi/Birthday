@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2b1425">
+  <title>A Little  Note For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">♡ <span>a little something</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle ambient music">♫ <span>Music off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">MADE WITH ALL MY HEART</p>
+      <h1>Today is all about <em>you.</em></h1>
+      <p class="hero-copy">A tiny corner of the internet, made to celebrate my favourite person.</p>
+      <button class="primary-btn" id="beginBtn">Open your surprise <span>♡</span></button>
+      <div class="scroll-note">A little magic awaits <span>↓</span></div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">A NOTE FROM ME TO YOU</p>
+        <h2>Just a little <em>love letter</em></h2>
+        <p>Some words I wanted you to have, today and always.</p>
+      </div>
+      <div class="envelope-wrap">
+        <button class="envelope" id="envelope" aria-label="Open your birthday letter">
+          <span class="envelope-flap"></span>
+          <span class="envelope-heart">♡</span>
+          <span class="envelope-hint">Tap to open</span>
+        </button>
+        <article class="letter-card" id="letterCard" aria-hidden="true">
+          <p class="letter-date">A SPECIAL DAY • JUST FOR YOU</p>
+          <h3>To my favourite human,</h3>
+          <p>Happy Birthday, Dear. I hope today reminds you how deeply you are appreciated, how much happiness you bring, and how wonderfully you make ordinary moments feel special.</p>
+          <p>Thank you for being you — for the smiles, the little things, the memories, and all the moments still waiting for us. I hope this new chapter brings you peace, exciting adventures, big wins, and every reason to smile.</p>
+          <p>Whatever the day brings, I’m cheering for you. Today, tomorrow, and always.</p>
+          <p class="signature">With all my love, <span>♡</span></p>
+          <button class="text-btn" id="closeLetter">Fold this little note ↑</button>
+  
+        </article>
+      </div>
+    </section>
+
+    <section class="cake-section section" id="cake">
+      <div class="section-heading">
+        <p class="eyebrow">MAKE A WISH</p>
+        <h2>A birthday wish <em>just for you</em></h2>
+        <p>Close your eyes, make a wish, then blow out the candles.</p>
+      </div>
+      <div class="cake-stage">
+        <div class="cake">
+          <div class="candles">
+            <button class="candle" aria-label="Blow out candle 1"><i class="flame"></i></button>
+            <button class="candle" aria-label="Blow out candle 2"><i class="flame"></i></button>
+            <button class="candle" aria-label="Blow out candle 3"><i class="flame"></i></button>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-body"><span class="icing-drip"></span><span class="cake-decoration">♡　♡　♡</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="wish-message" id="wishMessage">Tap each candle to make your wish come true ✨</p>
+        <button class="primary-btn" id="celebrateBtn">Celebrate! <span>✦</span></button>
+      </div>
+    </section>
+
+    <section class="reasons-section section" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW LITTLE REMINDERS</p>
+        <h2>Reasons you are <em>so special</em></h2>
+        <p>Open each note whenever you need a smile.</p>
+      </div>
+      <div class="reason-grid">
+        <button class="reason-card-1"><span>01</span><strong>Your Care for Me 😊</strong><small></small><b>♡</b></button>
+        <button class="reason-card-2"><span>02</span><strong>The Way You Make Me Feel Special ✨</strong><small></small><b>♡</b></button>
+        <button class="reason-card-3"><span>03</span><strong>Your Kind Nature ❤️</strong><small></small><b>♡</b></button>
+        <button class="reason-card-4"><span>04</span><strong>Your Anger 😌❤️</strong><small></small><b>♡</b></button>
+      </div>
+      <p class="tap-hint">Tap a card to reveal its little message</p>
+    </section>
+
+
+
+    <section class="final-section section" id="final">
+      <div class="final-heart">♡</div>
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2>May this year be as <em>wonderful</em> as you are.</h2>
+      <p class="final-copy">More laughter. More dreams coming true. More beautiful little moments. And a thousand reasons to feel loved.</p>
+      <p class="personal-wish">“If I could make one wish today, it would be to see you happy every single day. ❤️”</p>
+      <h3>Happy Birthday, Bhavesh! <span>♥</span></h3>
+      <button class="outline-btn" id="fireworksBtn">One more celebration ✨</button>
+      <footer>Made with love, just for you <span>♡</span></footer>
+    </section>
+  </main>
+
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
